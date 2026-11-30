@@ -35,12 +35,6 @@
   <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="45" align="middle">
   <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45" align="middle">
 </div>
-```
-
-O `align="right"` coloca o GIF no lado direito do conteúdo, enquanto os ícones ficam centralizados.
-
-Se o GitHub não mantiver os dois na mesma linha por falta de espaço, será necessário ajustar a largura dos ícones ou usar uma estrutura de colunas.
-
 
  
 
