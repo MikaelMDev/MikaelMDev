@@ -33,8 +33,8 @@
     <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45" />
     &nbsp;&nbsp;&nbsp;
   </p>
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100" />
 </div>
- <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100" />
-
+ 
 
 
