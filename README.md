@@ -21,20 +21,42 @@
 <hr> 
 
 <div align="center">
-  <p>
-    <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45" />
-    <span style="color:#A855F7; font-size:22px; vertical-align:middle;">✦</span>
-    <img src="https://skillicons.dev/icons?i=js&theme=dark" height="45" />
-    <span style="color:#A855F7; font-size:22px; vertical-align:middle;">✦</span>
-    <img src="https://skillicons.dev/icons?i=html&theme=dark" height="45" />
-    <span style="color:#A855F7; font-size:22px; vertical-align:middle;">✦</span>
-    <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45" />
-    <span style="color:#A855F7; font-size:22px; vertical-align:middle;">✦</span>
-    <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45" />
-    &nbsp;&nbsp;&nbsp;
-  </p>
-  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100" />
+  <table>
+    <tr>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45">
+      </td>
+      <td valign="middle" align="center">
+        <span style="color:#A855F7; font-size:24px;">✦</span>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=js&theme=dark" height="45">
+      </td>
+      <td valign="middle" align="center">
+        <span style="color:#A855F7; font-size:24px;">✦</span>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=html&theme=dark" height="45">
+      </td>
+      <td valign="middle" align="center">
+        <span style="color:#A855F7; font-size:24px;">✦</span>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45">
+      </td>
+      <td valign="middle" align="center">
+        <span style="color:#A855F7; font-size:24px;">✦</span>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45">
+      </td>
+      <td valign="middle">
+        <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100">
+      </td>
+    </tr>
+  </table>
 </div>
+
  
 
 
