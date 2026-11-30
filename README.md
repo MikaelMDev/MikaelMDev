@@ -21,40 +21,16 @@
 <hr> 
 
 <div align="center">
-  <table>
-    <tr>
-      <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45">
-      </td>
-      <td valign="middle" align="center">
-        <span style="color:#A855F7; font-size:24px;">✦</span>
-      </td>
-      <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=js&theme=dark" height="45">
-      </td>
-      <td valign="middle" align="center">
-        <span style="color:#A855F7; font-size:24px;">✦</span>
-      </td>
-      <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=html&theme=dark" height="45">
-      </td>
-      <td valign="middle" align="center">
-        <span style="color:#A855F7; font-size:24px;">✦</span>
-      </td>
-      <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45">
-      </td>
-      <td valign="middle" align="center">
-        <span style="color:#A855F7; font-size:24px;">✦</span>
-      </td>
-      <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45">
-      </td>
-      <td valign="middle">
-        <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100">
-      </td>
-    </tr>
-  </table>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=25&color=A855F7&width=25&height=45&lines=%E2%9C%A6" height="45">
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="45">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=25&color=A855F7&width=25&height=45&lines=%E2%9C%A6" height="45">
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="45">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=25&color=A855F7&width=25&height=45&lines=%E2%9C%A6" height="45">
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=25&color=A855F7&width=25&height=45&lines=%E2%9C%A6" height="45">
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45">
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100">
 </div>
 
  
