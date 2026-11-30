@@ -19,17 +19,18 @@
   </tr>
 </table>
 <hr> 
-
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45">
-  &nbsp; <span>💜</span> &nbsp;
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="45">
-  &nbsp; <span>💜</span> &nbsp;
-  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="45">
-  &nbsp; <span>💜</span> &nbsp;
-  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45">
-  &nbsp; <span>💜</span> &nbsp;
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45" />
+  &nbsp; <span>✦</span> &nbsp;
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="45" />
+  &nbsp; <span>✦</span> &nbsp;
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="45" />
+  &nbsp; <span>✦</span> &nbsp;
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45" />
+  &nbsp; <span>✦</span> &nbsp;
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100" align="center" />
 </p>
 
 
