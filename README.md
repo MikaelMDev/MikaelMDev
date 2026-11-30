@@ -29,6 +29,7 @@
   <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45" align="middle">
   <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="45" align="middle">
   <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45" align="middle">
+  &nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100" align="middle">
 </div>
 
