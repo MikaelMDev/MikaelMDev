@@ -18,5 +18,9 @@
     </td>
   </tr>
 </table>
-<hr> <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="120" align="right">
+<hr> 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react&theme=dark" height="45">
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="120" align="right">
+</p>
 
