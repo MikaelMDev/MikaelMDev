@@ -19,23 +19,19 @@
   </tr>
 </table>
 <hr> 
-
 <div align="center">
-<table>
-<tr>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="45"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="18"></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=js&theme=dark" height="45"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="18"></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=html&theme=dark" height="45"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="18"></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=css&theme=dark" height="45"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="18"></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=react&theme=dark" height="45"></td>
-<td valign="middle"><img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100"></td>
-</tr>
-</table>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45" align="middle">
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="45" align="middle">
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="45" align="middle">
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="45" align="middle">
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="45" align="middle">
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="45" align="middle">
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45" align="middle">
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/star.svg" width="18" height="45" align="middle">
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45" align="middle">
+  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100" align="middle">
 </div>
+
 
 
  
