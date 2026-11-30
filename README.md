@@ -19,13 +19,17 @@
   </tr>
 </table>
 <hr> 
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="40">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=20&color=FF55D9&width=20&height=40&lines=%E2%80%A2" />
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="40">
-  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="40">
-  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="40">
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="40">
-  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="120" align="right">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45">
+  &nbsp; <span>💜</span> &nbsp;
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="45">
+  &nbsp; <span>💜</span> &nbsp;
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" height="45">
+  &nbsp; <span>💜</span> &nbsp;
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" height="45">
+  &nbsp; <span>💜</span> &nbsp;
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45">
 </p>
+
 
