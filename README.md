@@ -32,7 +32,6 @@
     <span style="color:#A855F7; font-size:22px; vertical-align:middle;">✦</span>
     <img src="https://skillicons.dev/icons?i=react&theme=dark" height="45" />
     &nbsp;&nbsp;&nbsp;
-    <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100" />
   </p>
 </div>
  <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif" width="100" />
