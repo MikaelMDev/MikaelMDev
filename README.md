@@ -19,10 +19,10 @@
   </tr>
 </table>
 <hr> 
-
 <img src="https://raw.githubusercontent.com/MikaelMDev/MikaelMDev/main/assets/AvatarGitHub.gif"
      width="100"
-     align="right">
+     align="right"
+     valign="middle">
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python&theme=dark" height="45" align="middle">
