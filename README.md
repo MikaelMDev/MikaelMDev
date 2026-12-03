@@ -17,7 +17,6 @@
         width="100%"
       />
     </td>
-  </tr>
     <td width="50%">
       <img
         src="https://github-readme-stats.vercel.app/api/top-langs/?username=mikaelmdev&layout=compact&theme=radical&title_color=FF55D9&text_color=FFFFFF&bg_color=0D1117&hide_border=true"
